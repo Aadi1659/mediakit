@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aaditya (@aaditya.knows) · Media kit</title>
+<meta name="description" content="Media kit for @aaditya.knows: AI tools for Indian creators, in Hinglish. 10.6K followers, 551K reel views in 18 days.">
+<meta property="og:title" content="@aaditya.knows · Media kit">
+<meta property="og:description" content="AI tools for Indian creators, in Hinglish. 10.6K followers, 551K reel views in 18 days.">
+<meta property="og:image" content="https://aadi1659.github.io/mediakit/img/me.jpg">
+<style>
+  :root {
+    --bg: #0b0b0b;
+    --card: #151515;
+    --line: #262626;
+    --text: #f4f1ec;
+    --muted: #9a958d;
+    --accent: #d97757;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 48px 24px 64px; }
+  .label {
+    font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--accent); font-weight: 700; margin-bottom: 16px;
+  }
+  section { margin-top: 64px; }
+  h2 { font-size: 28px; line-height: 1.15; font-weight: 700; letter-spacing: -.01em; margin-bottom: 8px; }
+  p.sub { color: var(--muted); font-size: 16px; max-width: 620px; }
+
+  /* header */
+  header { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+  .avatar {
+    width: 96px; height: 96px; border-radius: 50%; object-fit: cover;
+    border: 3px solid var(--accent);
+  }
+  .who h1 { font-size: 34px; line-height: 1.1; font-weight: 700; letter-spacing: -.02em; }
+  .who .handle { color: var(--accent); font-weight: 700; text-decoration: none; }
+  .who .tag { color: var(--muted); margin-top: 4px; font-size: 15px; }
+  .cta { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 28px; }
+  .btn {
+    display: inline-block; padding: 12px 20px; border-radius: 999px;
+    text-decoration: none; font-weight: 700; font-size: 15px;
+    border: 1px solid var(--line);
+  }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #111; }
+
+  .hero { margin-top: 48px; font-size: 40px; line-height: 1.1; font-weight: 700; letter-spacing: -.02em; }
+  .hero em { font-style: normal; color: var(--accent); }
+  .hero-note { color: var(--muted); margin-top: 14px; font-size: 16px; max-width: 620px; }
+
+  /* stats */
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+  .stat .n { font-size: 34px; font-weight: 700; letter-spacing: -.02em; line-height: 1.1; }
+  .stat .n span { color: var(--accent); }
+  .stat .k { color: var(--muted); font-size: 14px; margin-top: 6px; }
+  .asof { color: var(--muted); font-size: 13px; margin-top: 12px; }
+
+  /* reels */
+  .reels { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 24px; }
+  .reel { text-decoration: none; display: block; }
+  .reel .thumb {
+    position: relative; aspect-ratio: 9 / 16; border-radius: 14px; overflow: hidden;
+    background: var(--card); border: 1px solid var(--line);
+  }
+  .reel img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .reel .views {
+    position: absolute; left: 8px; bottom: 8px; background: rgba(0,0,0,.72);
+    padding: 4px 9px; border-radius: 999px; font-size: 13px; font-weight: 700;
+  }
+  .reel .views b { color: var(--accent); }
+  .reel .t { font-size: 14px; font-weight: 700; margin-top: 10px; line-height: 1.3; }
+  .reel .c { font-size: 13px; color: var(--muted); }
+
+  /* DM engine */
+  .engine { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px; }
+  .step { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+  .step .num { color: var(--accent); font-weight: 700; font-size: 14px; }
+  .step h3 { font-size: 18px; margin: 6px 0 6px; }
+  .step p { color: var(--muted); font-size: 15px; }
+
+  /* two col */
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 24px; }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+  .box h3 { font-size: 18px; margin-bottom: 10px; }
+  .box ul { list-style: none; }
+  .box li { padding: 7px 0; border-top: 1px solid var(--line); color: var(--text); font-size: 15px; }
+  .box li:first-child { border-top: 0; padding-top: 0; }
+  .box .muted { color: var(--muted); font-size: 14px; margin-top: 12px; }
+
+  /* rates */
+  .rates { margin-top: 24px; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+  .rate { display: flex; justify-content: space-between; gap: 16px; padding: 18px 22px; border-top: 1px solid var(--line); background: var(--card); }
+  .rate:first-child { border-top: 0; }
+  .rate .what b { display: block; font-size: 17px; }
+  .rate .what span { color: var(--muted); font-size: 14px; }
+  .rate .price { font-size: 20px; font-weight: 700; white-space: nowrap; }
+  .rate .price small { display: block; text-align: right; font-size: 12px; color: var(--muted); font-weight: 400; }
+  .rate.best { background: #1d1410; }
+  .rate.best .price { color: var(--accent); }
+  .fine { color: var(--muted); font-size: 14px; margin-top: 14px; }
+
+  .partner { display: flex; align-items: center; gap: 14px; margin-top: 20px; }
+  .pill { border: 1px solid var(--line); border-radius: 999px; padding: 10px 18px; font-weight: 700; }
+
+  footer { margin-top: 72px; padding-top: 32px; border-top: 1px solid var(--line); }
+  footer h2 { font-size: 32px; }
+  footer .small { color: var(--muted); font-size: 13px; margin-top: 28px; }
+
+  @media (max-width: 760px) {
+    .wrap { padding: 32px 18px 48px; }
+    .hero { font-size: 28px; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .stat .n { font-size: 28px; }
+    .reels { grid-template-columns: repeat(5, 62%); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
+    .reel { scroll-snap-align: start; }
+    .engine, .two { grid-template-columns: 1fr; }
+    h2 { font-size: 24px; }
+  }
+
+  @media print {
+    @page { size: A4; margin: 0; }
+    html, body { background: var(--bg); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { zoom: .86; }
+    .wrap { padding: 14mm 14mm 10mm; max-width: none; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+    .no-print { display: none !important; }
+    section { margin-top: 34px; }
+    .label, h2, p.sub { break-after: avoid; }
+    .stats, .reels, .engine, .two, .rates, .stat, .step, .box, .rate, .reel, footer { break-inside: avoid; }
+    .hero { margin-top: 28px; font-size: 32px; }
+    .reels { grid-template-columns: repeat(5, 1fr); overflow: visible; }
+    .stats { grid-template-columns: repeat(3, 1fr); }
+    .engine { grid-template-columns: repeat(3, 1fr); }
+    .two { grid-template-columns: 1fr 1fr; }
+    footer { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img class="avatar" src="img/me.jpg" alt="Aaditya">
+    <div class="who">
+      <h1>Aaditya</h1>
+      <a class="handle" href="https://www.instagram.com/aaditya.knows/">@aaditya.knows</a>
+      <div class="tag">I build free AI tools you can use today · AI Engineer · BTech CSE · MBA</div>
+    </div>
+  </header>
+
+  <div class="cta">
+    <a class="btn primary" href="mailto:aaditya.collabs@gmail.com?subject=Collab%20with%20%40aaditya.knows">Email aaditya.collabs@gmail.com</a>
+    <a class="btn" href="https://www.instagram.com/aaditya.knows/">DM on Instagram</a>
+    <a class="btn no-print" href="mediakit.pdf" download>Download PDF</a>
+  </div>
+
+  <div class="hero">15 Nov: first reel.<br>2 Dec: <em>10,000 followers.</em></div>
+  <p class="hero-note">AI tools and workflows for Indian creators, students and freelancers, in Hinglish. Every reel shows a real tool working, and every reel sends viewers a link by DM.</p>
+
+  <section>
+    <div class="label">The numbers</div>
+    <div class="stats">
+      <div class="stat"><div class="n">10.6<span>K</span></div><div class="k">followers</div></div>
+      <div class="stat"><div class="n">551<span>K</span></div><div class="k">reel views in 18 days (28 reels)</div></div>
+      <div class="stat"><div class="n">29.7<span>K</span></div><div class="k">comments: 5.4% of views</div></div>
+      <div class="stat"><div class="n">6</div><div class="k">reels past 20K views</div></div>
+      <div class="stat"><div class="n">14.3<span>K</span></div><div class="k">auto-DMs sent to commenters</div></div>
+      <div class="stat"><div class="n">22.4<span>K</span></div><div class="k">link clicks from those DMs</div></div>
+    </div>
+    <p class="asof">As of 3 Dec 2026. Views and comments from the 28 reels on the grid; DMs and clicks from SuperProfile (clicks include repeat clicks). A typical reel gets 4–5K views; breakouts go to 50K–140K.</p>
+  </section>
+
+  <section>
+    <div class="label">Top reels</div>
+    <h2>Proof, not promises.</h2>
+    <p class="sub">Tap any reel to see it live on Instagram.</p>
+    <div class="reels">
+      <a class="reel" href="https://www.instagram.com/reel/DgcAlLepF1C/" target="_blank" rel="noopener">
+        <div class="thumb"><img src="img/52b.jpg" alt="My AI team's first meeting" loading="lazy"><div class="views"><b>140K</b> views</div></div>
+        <div class="t">My AI team's first meeting</div><div class="c">3,246 comments · 2 Dec</div>
+      </a>
+      <a class="reel" href="https://www.instagram.com/reel/Df9QA8MJ71p/" target="_blank" rel="noopener">
+        <div class="thumb"><img src="img/mobile.jpg" alt="Free AI clipping tool on your phone" loading="lazy"><div class="views"><b>112K</b> views</div></div>
+        <div class="t">Free AI clipping tool, on your phone</div><div class="c">12,394 comments · 20 Nov</div>
+      </a>
+      <a class="reel" href="https://www.instagram.com/reel/DgGUzUCz9WP/" target="_blank" rel="noopener">
+        <div class="thumb"><img src="img/r25c.jpg" alt="Phone clipper, part 2" loading="lazy"><div class="views"><b>83K</b> views</div></div>
+        <div class="t">Phone clipper, part 2</div><div class="c">6,280 comments · 23 Nov</div>
+      </a>
+      <a class="reel" href="https://www.instagram.com/reel/Df4T8x1Ix8S/" target="_blank" rel="noopener">
+        <div class="thumb"><img src="img/opus.jpg" alt="Earn by clipping with AI" loading="lazy"><div class="views"><b>54K</b> views</div></div>
+        <div class="t">Earn by clipping with AI</div><div class="c">811 comments · 18 Nov</div>
+      </a>
+      <a class="reel" href="https://www.instagram.com/reel/DgAatnIzFUx/" target="_blank" rel="noopener">
+        <div class="thumb"><img src="img/clip.jpg" alt="Free laptop clipping tool" loading="lazy"><div class="views"><b>38K</b> views</div></div>
+        <div class="t">Free laptop clipping tool</div><div class="c">3,321 comments · 21 Nov</div>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <div class="label">Why brands get more than views</div>
+    <h2>Your link, in thousands of DMs.</h2>
+    <p class="sub">My audience comments to get the tool. An automation then sends them a DM with the link. On a sponsored reel, that link is yours.</p>
+    <div class="engine">
+      <div class="step"><div class="num">01</div><h3>The reel shows your product working</h3><p>A real demo in my own words and style, not a read-out ad.</p></div>
+      <div class="step"><div class="num">02</div><h3>Viewers comment to get it</h3><p>My reels average 5.4 comments per 100 views. One reel got 12,394 comments.</p></div>
+      <div class="step"><div class="num">03</div><h3>They get your link by DM</h3><p>14.3K DMs and 22.4K link clicks in 18 days. You can use your own tracking link or code.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="label">Audience and partners</div>
+    <div class="two">
+      <div class="box">
+        <h3>Who the content is for</h3>
+        <ul>
+          <li>India, in Hinglish (Hindi + English)</li>
+          <li>Creators and clippers who want to earn with AI</li>
+          <li>Students and freelancers learning AI tools</li>
+          <li>People who want free tools that work on their phone</li>
+        </ul>
+        <p class="muted">Full audience breakdown (cities, age, gender) from Instagram Insights on request.</p>
+      </div>
+      <div class="box">
+        <h3>Worked with</h3>
+        <ul>
+          <li><b>SuperProfile</b> · paid partnership reel with an auto-DM link (Nov 2026)</li>
+        </ul>
+        <p class="muted">Good fits: AI apps, creator tools, video and editing tools, upskilling and job platforms, productivity apps.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="label">Work with me</div>
+    <h2>Formats and starting rates</h2>
+    <div class="rates">
+      <div class="rate">
+        <div class="what"><b>Dedicated reel</b><span>Your product as the reel's main tool, with your link in the auto-DM</span></div>
+        <div class="price">₹6,000<small>starting</small></div>
+      </div>
+      <div class="rate">
+        <div class="what"><b>Story set</b><span>3 frames with a link sticker</span></div>
+        <div class="price">₹1,500<small>starting</small></div>
+      </div>
+      <div class="rate best">
+        <div class="what"><b>Reel + story set</b><span>The reel, then stories pointing back to it</span></div>
+        <div class="price">₹7,000<small>starting</small></div>
+      </div>
+      <div class="rate">
+        <div class="what"><b>Usage rights</b><span>Run the reel as your ad, or repost it on your own channels</span></div>
+        <div class="price">+50%<small>of the post price</small></div>
+      </div>
+    </div>
+    <p class="fine">Every sponsored post is labelled as a paid partnership.</p>
+  </section>
+
+  <footer>
+    <div class="label">Let's talk</div>
+    <h2>Have a product my audience should try?</h2>
+    <div class="cta">
+      <a class="btn primary" href="mailto:aaditya.collabs@gmail.com?subject=Collab%20with%20%40aaditya.knows">aaditya.collabs@gmail.com</a>
+      <a class="btn" href="https://www.instagram.com/aaditya.knows/">@aaditya.knows</a>
+    </div>
+    <p class="small">Numbers updated 3 Dec 2026.</p>
+  </footer>
+
+</div>
+</body>
+</html>
