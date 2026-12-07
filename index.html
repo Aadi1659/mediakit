@@ -125,6 +125,14 @@ h1 .o{color:var(--o);font-weight:inherit}
 .ab.hi u{background:var(--o)}
 .ab.hi span{color:var(--ink)}
 .ab b{text-align:right;font-variant-numeric:tabular-nums}
+.ab u{min-width:4px}
+.gen{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.gen h3{font-size:20px;letter-spacing:-.01em;margin-bottom:8px}
+.gk{display:flex;justify-content:space-between;font-size:15px;color:var(--mute)}
+.gk b{color:var(--ink);margin-left:6px;font-variant-numeric:tabular-nums}
+.gb{display:flex;gap:4px;height:8px;margin-top:8px}
+.gb u{border-radius:4px;background:var(--o)}
+.gb u+u{flex:1;background:#6b665f}
 
 /* rates */
 .rates{margin-top:36px;border-top:1px solid var(--line)}
@@ -174,7 +182,9 @@ h1 .o{color:var(--o);font-weight:inherit}
   .dm,.two,.aud,.rates,.strip,.reels,.rate,.end{break-inside:avoid}
   .chart .line{animation:none!important}
   .rates{margin-top:20px}
-  .rate{padding:13px 0}
+  .rate{padding:10px 0}
+  .gen{margin-top:18px;padding-top:18px;break-inside:avoid}
+  .two{margin-top:30px}
   .end{padding-block:40px}
   .end h2,.end p,.end p.foot{max-width:none}
   .end h2{font-size:60px}
@@ -273,7 +283,12 @@ h1 .o{color:var(--o);font-weight:inherit}
     <div class="aud">
       <div><h3>Age</h3><div class="ab"><span>13–17</span><i><u style="width:5.6%"></u></i><b>3.1%</b></div><div class="ab hi"><span>18–24</span><i><u style="width:100.0%"></u></i><b>55.8%</b></div><div class="ab hi"><span>25–34</span><i><u style="width:58.8%"></u></i><b>32.8%</b></div><div class="ab"><span>35–44</span><i><u style="width:10.0%"></u></i><b>5.6%</b></div><div class="ab"><span>45+</span><i><u style="width:4.5%"></u></i><b>2.5%</b></div></div>
       <div><h3>Top cities</h3><div class="ab"><span>Delhi</span><i><u style="width:100.0%"></u></i><b>14.6%</b></div><div class="ab"><span>Mumbai</span><i><u style="width:43.8%"></u></i><b>6.4%</b></div><div class="ab"><span>Bengaluru</span><i><u style="width:31.5%"></u></i><b>4.6%</b></div><div class="ab"><span>Ahmedabad</span><i><u style="width:28.1%"></u></i><b>4.1%</b></div><div class="ab"><span>Jaipur</span><i><u style="width:26.7%"></u></i><b>3.9%</b></div></div>
-      <div><h3>Country and gender</h3><div class="ab hi"><span>India</span><i><u style="width:100.0%"></u></i><b>87.3%</b></div><div class="ab"><span>Pakistan</span><i><u style="width:7.4%"></u></i><b>6.5%</b></div><div class="ab"><span>Bangladesh</span><i><u style="width:2.9%"></u></i><b>2.5%</b></div><div class="ab"><span>Men</span><i><u style="width:100.0%"></u></i><b>94.9%</b></div><div class="ab"><span>Women</span><i><u style="width:5.4%"></u></i><b>5.1%</b></div></div>
+      <div><h3>Top countries</h3><div class="ab hi"><span>India</span><i><u style="width:100.0%"></u></i><b>87.3%</b></div><div class="ab"><span>Pakistan</span><i><u style="width:7.4%"></u></i><b>6.5%</b></div><div class="ab"><span>Bangladesh</span><i><u style="width:2.9%"></u></i><b>2.5%</b></div><div class="ab"><span>Nepal</span><i><u style="width:1.8%"></u></i><b>1.6%</b></div><div class="ab"><span>UAE</span><i><u style="width:0.5%"></u></i><b>0.4%</b></div></div>
+    </div>
+    <div class="gen">
+      <h3>Gender</h3>
+      <div class="gk"><span>Men <b>94.9%</b></span><span>Women <b>5.1%</b></span></div>
+      <div class="gb"><u style="width:94.9%"></u><u></u></div>
     </div>
     <div class="two">
       <div>
